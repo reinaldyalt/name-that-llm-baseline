@@ -1,0 +1,21 @@
+{
+  "metric": "balanced_accuracy",
+  "oof_balanced_accuracy": 1.0,
+  "fold_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "fold_mean": 1.0,
+  "fold_std": 0.0,
+  "chance_level": 0.05555555555555555,
+  "negative_control_shuffled_mean": 0.060022419682765914,
+  "n_train": 2340,
+  "n_prompts": 130,
+  "n_classes": 18,
+  "protocol": "5-fold GroupKFold by prompt_id (prompt-disjoint)",
+  "model": "word TF-IDF (1-2g) + char TF-IDF (3-5g) -> LogisticRegression C=10, balanced",
+  "runtime_seconds": 320.5
+}
